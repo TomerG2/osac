@@ -43,6 +43,9 @@ CLAUDE.local.md
 # Per-worktree agent context (Jira summary written by osac-new-worktree).
 .ai-context/
 
+# Local working notes: investigation handoffs, issue scratch, spike write-ups.
+/issues/
+
 # Shared design/prd guidance (fan-out). No repo-local files in these trees —
 # ignore the directories so new shared names do not require a gitignore bump.
 .design/
